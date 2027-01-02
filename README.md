@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0d2818,100:0d1117&height=220&section=header&text=x11t200z&fontSize=80&fontColor=00ff41&fontAlignY=35&desc=Cybersecurity%20Student%20%7C%20Blue%20Team%20Enthusiast&descSize=18&descColor=e6edf3&descAlignY=55&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:bfdbfe,50:dbeafe,100:bfdbfe&height=220&section=header&text=x11t200z&fontSize=80&fontColor=0f172a&fontAlignY=35&desc=Cybersecurity%20Student%20%7C%20Blue%20Team%20Enthusiast&descSize=18&descColor=2563eb&descAlignY=55&animation=fadeIn"/>
 
 <!-- TYPING SVG -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&random=false&width=600&lines=%F0%9F%94%90+Securing+the+Digital+World;%F0%9F%9B%A1%EF%B8%8F+Blue+Team+%7C+SOC+Analyst;%F0%9F%94%8D+Malware+Analysis+%7C+Threat+Hunting;%F0%9F%8E%93+Academy+of+Cryptography+Techniques)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&random=false&width=600&lines=%F0%9F%94%90+Securing+the+Digital+World;%F0%9F%9B%A1%EF%B8%8F+Blue+Team+%7C+SOC+Analyst;%F0%9F%94%8D+Malware+Analysis+%7C+Threat+Hunting;%F0%9F%8E%93+Academy+of+Cryptography+Techniques)](https://git.io/typing-svg)
 
 </div>
 
@@ -29,82 +29,23 @@
 <!-- SKILLS & TOOLS -->
 ## `> cat /etc/skills.conf`
 
-<details>
-<summary>🔍 SOC Analyst</summary>
-<br>
-
-**`Alert Triage & Monitoring`**
-<p align="center">
-  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Elastic_Stack-005571?style=for-the-badge&logo=elasticstack&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Wazuh-00A9E5?style=for-the-badge&logo=wazuh&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cortex_XDR-F04E23?style=for-the-badge&logo=paloaltonetworks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Microsoft_Defender_XDR-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Suricata-EF7D00?style=for-the-badge&logo=suricata&logoColor=white"/>
-</p>
-
-**`Network Analysis`**
-<p align="center">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-</p>
-
-</details>
-
-<details>
-<summary>🦠 Malware Analyst</summary>
-<br>
-
-**`Static Analysis`**
-<p align="center">
-  <img src="https://img.shields.io/badge/IDA_Pro-4B0082?style=for-the-badge&logo=hexrays&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ghidra-FF0000?style=for-the-badge&logo=ghidra&logoColor=white"/>
-</p>
-
-**`Dynamic Analysis`**
-<p align="center">
-  <img src="https://img.shields.io/badge/ProcMon-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Regshot-2B579A?style=for-the-badge&logo=windows&logoColor=white"/>
-</p>
-
-**`Threat Intel & Sandbox`**
-<p align="center">
-  <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hybrid_Analysis-1A1A2E?style=for-the-badge&logo=crowdstrike&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AbuseIPDB-C62828?style=for-the-badge&logo=abuseipdb&logoColor=white"/>
-</p>
-
-</details>
-
-<details>
-<summary>🕵️ Penetration Tester</summary>
-<br>
-
-**`Web App Testing`**
-<p align="center">
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white"/>
-</p>
-
-**`Vulnerability Scanning`**
-<p align="center">
-  <img src="https://img.shields.io/badge/Nessus-00C176?style=for-the-badge&logo=tenable&logoColor=white"/>
-</p>
-
-</details>
+| Role | Focus | Tools & Platforms |
+| :--- | :--- | :--- |
+| **🔍 SOC Analyst** | Alert Triage & Monitoring | ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white) ![Elastic Stack](https://img.shields.io/badge/Elastic_Stack-005571?style=flat&logo=elasticstack&logoColor=white) ![Wazuh](https://img.shields.io/badge/Wazuh-00A9E5?style=flat&logo=wazuh&logoColor=white) ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat&logo=opensearch&logoColor=white) ![Cortex XDR](https://img.shields.io/badge/Cortex_XDR-F04E23?style=flat&logo=paloaltonetworks&logoColor=white) ![Microsoft Defender XDR](https://img.shields.io/badge/Microsoft_Defender_XDR-0078D4?style=flat&logo=microsoft&logoColor=white) ![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white) ![Suricata](https://img.shields.io/badge/Suricata-EF7D00?style=flat&logo=suricata&logoColor=white) |
+| | Network Analysis | ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white) |
+| **🦠 Malware Analyst** | Static Analysis | ![IDA Pro](https://img.shields.io/badge/IDA_Pro-4B0082?style=flat&logo=hexrays&logoColor=white) ![Ghidra](https://img.shields.io/badge/Ghidra-FF0000?style=flat&logo=ghidra&logoColor=white) |
+| | Dynamic Analysis | ![ProcMon](https://img.shields.io/badge/ProcMon-0078D4?style=flat&logo=microsoft&logoColor=white) ![Sysmon](https://img.shields.io/badge/Sysmon-0078D4?style=flat&logo=microsoft&logoColor=white) ![Regshot](https://img.shields.io/badge/Regshot-2B579A?style=flat&logo=windows&logoColor=white) |
+| | Threat Intel & Sandbox | ![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=flat&logo=virustotal&logoColor=white) ![Hybrid Analysis](https://img.shields.io/badge/Hybrid_Analysis-1A1A2E?style=flat&logo=crowdstrike&logoColor=white) ![AbuseIPDB](https://img.shields.io/badge/AbuseIPDB-C62828?style=flat&logo=abuseipdb&logoColor=white) |
+| **🕵️ Penetration Tester** | Web App Testing | ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=burpsuite&logoColor=white) ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat&logo=owasp&logoColor=white) |
+| | Vulnerability Scanning | ![Nessus](https://img.shields.io/badge/Nessus-00C176?style=flat&logo=tenable&logoColor=white) |
 
 ---
 
 <!-- GITHUB STATS -->
 ## `> neofetch --stats`
 
-
-
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=x11t200z&theme=chartreuse-dark&hide_border=true&background=0d1117&stroke=00ff41&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=00ff41&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=555555" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=x11t200z&background=ffffff&border=dbeafe&border_radius=12&stroke=dbeafe&ring=2563eb&fire=2563eb&currStreakLabel=2563eb&sideLabels=2563eb&currStreakNum=0f172a&sideNums=0f172a&dates=64748b" alt="GitHub Streak"/>
 </div>
 
 ---
@@ -113,7 +54,7 @@
 ## `> tail -f /var/log/contributions.log`
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=x11t200z&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area_color=00ff41&area=true&hide_border=true&custom_title=Contribution%20Timeline" alt="Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=x11t200z&bg_color=ffffff&color=0f172a&line=2563eb&point=1d4ed8&area_color=93c5fd&area=true&hide_border=true&custom_title=Contribution%20Timeline" alt="Activity Graph"/>
 </div>
 
 ---
@@ -125,7 +66,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/x11t200z/x11t200z/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/x11t200z/x11t200z/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/x11t200z/x11t200z/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/x11t200z/x11t200z/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
@@ -139,17 +80,17 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://x11t200z.netlify.app/">
-    <img src="https://img.shields.io/badge/Blog-00ff41?style=for-the-badge&logo=jekyll&logoColor=0d1117"/>
+    <img src="https://img.shields.io/badge/Blog-2563EB?style=for-the-badge&logo=jekyll&logoColor=white"/>
   </a>
   <a href="https://medium.com/@x11t200z">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Medium-0F172A?style=for-the-badge&logo=medium&logoColor=white"/>
   </a>
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=x11t200z&color=00ff41&style=for-the-badge&label=PROFILE+VIEWS"/>
+  <img src="https://komarev.com/ghpvc/?username=x11t200z&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS"/>
 </div>
 
 ---
@@ -172,4 +113,4 @@
 </div>
 
 <!-- FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0d2818,100:0d1117&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:bfdbfe,50:dbeafe,100:bfdbfe&height=120&section=footer"/>
