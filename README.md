@@ -1,10 +1,7 @@
 <div align="center">
 
 <!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:bfdbfe,50:dbeafe,100:bfdbfe&height=220&section=header&text=x11t200z&fontSize=80&fontColor=0f172a&fontAlignY=35&desc=Cybersecurity%20Student%20%7C%20Blue%20Team%20Enthusiast&descSize=18&descColor=2563eb&descAlignY=55&animation=fadeIn"/>
-
-<!-- TYPING SVG -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&random=false&width=600&lines=%F0%9F%94%90+Securing+the+Digital+World;%F0%9F%9B%A1%EF%B8%8F+Blue+Team+%7C+SOC+Analyst;%F0%9F%94%8D+Malware+Analysis+%7C+Threat+Hunting;%F0%9F%8E%93+Academy+of+Cryptography+Techniques)](https://git.io/typing-svg)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:bfdbfe,50:dbeafe,100:bfdbfe&height=220&section=header&text=x11t200z&fontSize=80&fontColor=0f172a&fontAlignY=35&desc=Blue%20Team%20%7C%20SOC%20Analyst&descSize=18&descColor=2563eb&descAlignY=55&animation=fadeIn"/>
 
 </div>
 
