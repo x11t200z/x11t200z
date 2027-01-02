@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=220&section=header&text=x11t200z&fontSize=80&fontColor=00ff41&fontAlignY=35&desc=Cybersecurity%20Student%20%7C%20Blue%20Team%20Enthusiast&descSize=18&descColor=00ff41&descAlignY=55&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0d2818,100:0d1117&height=220&section=header&text=x11t200z&fontSize=80&fontColor=00ff41&fontAlignY=35&desc=Cybersecurity%20Student%20%7C%20Blue%20Team%20Enthusiast&descSize=18&descColor=e6edf3&descAlignY=55&animation=twinkling"/>
 
 <!-- TYPING SVG -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&random=false&width=600&lines=%F0%9F%94%90+Securing+the+Digital+World;%F0%9F%9B%A1%EF%B8%8F+Blue+Team+%7C+SOC+Analyst;%F0%9F%94%8D+Malware+Analysis+%7C+Threat+Hunting;%F0%9F%8E%93+Academy+of+Cryptography+Techniques)](https://git.io/typing-svg)
@@ -15,12 +15,10 @@
 ┌──[x11t200z@github]─[~/about]
 └─$ cat profile.txt
 
-  Name       : Duc Thang (Luu Duc Thang)
+  Name       : Duc Thang
   University : Academy of Cryptography Techniques (KMA)
-  Year       : 4th Year Student
-  Major      : Cybersecurity
-  Focus      : Blue Team | SOC | Malware Analysis
-  Goal       : Security Engineer
+  Major      : InfoSec
+  Focus      : Blue Team | SOC Analyst
   Location   : Vietnam 🇻🇳
 
 └─$ exit
@@ -39,9 +37,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Elastic_Stack-005571?style=for-the-badge&logo=elasticstack&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wazuh-00A9E5?style=for-the-badge&logo=wazuh&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white"/>
   <img src="https://img.shields.io/badge/Cortex_XDR-F04E23?style=for-the-badge&logo=paloaltonetworks&logoColor=white"/>
   <img src="https://img.shields.io/badge/Microsoft_Defender_XDR-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
   <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Suricata-EF7D00?style=for-the-badge&logo=suricata&logoColor=white"/>
 </p>
 
 **`Network Analysis`**
@@ -72,6 +74,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white"/>
   <img src="https://img.shields.io/badge/Hybrid_Analysis-1A1A2E?style=for-the-badge&logo=crowdstrike&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AbuseIPDB-C62828?style=for-the-badge&logo=abuseipdb&logoColor=white"/>
 </p>
 
 </details>
@@ -92,29 +95,6 @@
 </p>
 
 </details>
-
-<details>
-<summary>💻 Developer</summary>
-<br>
-
-**`Languages`**
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-</p>
-
-**`Web`**
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-</p>
-
-</details>
-
 
 ---
 
@@ -192,4 +172,4 @@
 </div>
 
 <!-- FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0d2818,100:0d1117&height=120&section=footer"/>
